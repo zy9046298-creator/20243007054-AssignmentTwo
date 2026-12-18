@@ -11,7 +11,7 @@ android {
     defaultConfig {
         applicationId = "com.example.whackamole"
         minSdk = 24
-        targetSdk = 37
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
     }
@@ -31,5 +31,6 @@ android {
 
 dependencies {
     implementation(libs.appcompat)
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
     implementation(libs.material)
 }

@@ -8,5 +8,8 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".GameActivity" android:exported="false" android:noHistory="true" />
+        <activity android:name=".PlayerActivity" android:exported="false" android:noHistory="true" />
+        <activity android:name=".LeaderboardActivity" android:exported="false" android:noHistory="true" />
     </application>
 </manifest>
